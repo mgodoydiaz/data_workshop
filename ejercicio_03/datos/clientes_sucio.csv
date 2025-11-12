@@ -1,0 +1,22 @@
+id_cliente,nombre,edad,email,ciudad,ingreso_mensual,fecha_registro
+1,Juan Pérez,35,juan.perez@email.com,Madrid,3500.50,2023-01-15
+2,María García,28,maria.garcia@email.com,Barcelona,4200.00,2023-02-20
+3,Carlos López,,carlos.lopez@email.com,Sevilla,3800.75,2023-03-10
+4,Ana Martínez,42,ana.martinez@email.com,Madrid,,2023-04-05
+5,Luis Rodríguez,31,luis.rodriguez@email,Valencia,3200.00,2023-05-12
+6,Carmen Sánchez,38,carmen.sanchez@email.com,Barcelona,5500.00,15/06/2023
+7,José Fernández,150,jose.fernandez@email.com,Sevilla,3900.50,2023-07-22
+8,Isabel Gómez,29,,Madrid,4100.00,2023-08-30
+9,Antonio Ruiz,45,antonio.ruiz@email.com,Valencia,3600.00,2023-09-14
+10,Laura Torres,33,laura.torres@email.com,Madrid,4800.00,2023-10-18
+1,Juan Pérez,35,juan.perez@email.com,Madrid,3500.50,2023-01-15
+11,Pedro Ramírez,-5,pedro.ramirez@email.com,Barcelona,3300.00,2023-11-25
+12,Sofía Flores,27,sofia.flores@email.com,,4500.00,2023-12-03
+13,Miguel Herrera,39,miguel.herrera@email.com,Sevilla,2800.00,2024-01-09
+14,Elena Morales,,elena.morales@email.com,Valencia,999999.00,2024-02-14
+15,Javier Castro,52,javier.castro@email.com,Madrid,3700.00,2024-03-20
+16,Patricia Ortiz,30,patricia.ortiz@email.com,Barcelona,,2024-04-11
+17,Francisco Ramos,36,francisco.ramos@email,Sevilla,4000.00,05-25-2024
+18,Rosa Navarro,41,rosa.navarro@email.com,Valencia,3400.00,2024-06-07
+19,Manuel Silva,34,manuel.silva@email.com,Madrid,4300.00,2024-07-15
+20,Teresa Romero,26,,Barcelona,3900.00,2024-08-22
