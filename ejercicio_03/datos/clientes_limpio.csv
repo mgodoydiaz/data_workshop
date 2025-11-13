@@ -1,0 +1,20 @@
+id_cliente,nombre,edad,email,ciudad,ingreso_mensual,fecha_registro
+1,Juan Pérez,35.0,juan.perez@email.com,Madrid,3500.5,2023-01-15
+2,María García,28.0,maria.garcia@email.com,Barcelona,4200.0,2023-02-20
+3,Carlos López,34.5,carlos.lopez@email.com,Sevilla,3800.75,2023-03-10
+4,Ana Martínez,42.0,ana.martinez@email.com,Madrid,4080.1,2023-04-05
+5,Luis Rodríguez,31.0,email_invalido@unknown.com,Valencia,3200.0,2023-05-12
+6,Carmen Sánchez,38.0,carmen.sanchez@email.com,Barcelona,3900.5,2023-06-15
+7,José Fernández,34.5,jose.fernandez@email.com,Sevilla,3900.5,2023-07-22
+8,Isabel Gómez,29.0,sin_email@unknown.com,Madrid,4100.0,2023-08-30
+9,Antonio Ruiz,45.0,antonio.ruiz@email.com,Valencia,3600.0,2023-09-14
+10,Laura Torres,33.0,laura.torres@email.com,Madrid,4800.0,2023-10-18
+11,Pedro Ramírez,34.5,pedro.ramirez@email.com,Barcelona,3300.0,2023-11-25
+13,Miguel Herrera,39.0,miguel.herrera@email.com,Sevilla,2800.0,2024-01-09
+14,Elena Morales,34.5,elena.morales@email.com,Valencia,3900.5,2024-02-14
+15,Javier Castro,52.0,javier.castro@email.com,Madrid,3700.0,2024-03-20
+16,Patricia Ortiz,30.0,patricia.ortiz@email.com,Barcelona,4225.0,2024-04-11
+17,Francisco Ramos,36.0,email_invalido@unknown.com,Sevilla,4000.0,2024-05-25
+18,Rosa Navarro,41.0,rosa.navarro@email.com,Valencia,3400.0,2024-06-07
+19,Manuel Silva,34.0,manuel.silva@email.com,Madrid,4300.0,2024-07-15
+20,Teresa Romero,26.0,sin_email@unknown.com,Barcelona,3900.0,2024-08-22
